@@ -1,6 +1,7 @@
 {
-  "version": "1.1.0",
-  "updatedAt": "2026-12-30",
+  "version": "1.2.0",
+  "updatedAt": "2026-12-31",
+  "license": "MIT",
   "skills": [
     {
       "id": "comparador-opciones-tabla",
@@ -38,13 +39,79 @@
     {
       "id": "extraer-datos-pdf",
       "name": "Extraer datos clave de un PDF",
-      "description": "Lee texto localmente desde un PDF en Descargas ($0 tokens con lopdf), detecta fechas/montos/pendientes y lo envía a Notes.",
+      "description": "Lee texto localmente desde un PDF en Descargas ($0 tokens, lectura local), detecta fechas/montos/pendientes y lo envía a Notes.",
       "surfaces": ["agent", "notes"],
       "triggers": ["pdf", "factura", "extraer datos", "descargas", "documento"],
       "mode": "compact_steps",
       "version": "1.0.0",
       "starter": true,
       "download_url": "https://raw.githubusercontent.com/sayh09/leiter-skills/main/skills/extraer-datos-pdf/SKILL.md"
+    },
+    {
+      "id": "auditar-seguridad-diff",
+      "name": "Auditoría de seguridad antes de commit",
+      "description": "Revisa diffs buscando secretos filtrados, permisos débiles, inyección y validación faltante antes de guardar o publicar código.",
+      "surfaces": ["agent", "terminal", "files"],
+      "triggers": ["auditar seguridad", "antes de commit", "revisar diff seguridad", "secretos"],
+      "mode": "compact_steps",
+      "version": "1.0.0",
+      "starter": false,
+      "download_url": "https://raw.githubusercontent.com/sayh09/leiter-skills/main/skills/auditar-seguridad-diff/SKILL.md"
+    },
+    {
+      "id": "comparar-librerias-tecnicas",
+      "name": "Comparativa técnica de librerías",
+      "description": "Compara 2–3 librerías o frameworks en peso, mantenimiento, licencia y riesgo de migración con una recomendación clara.",
+      "surfaces": ["browse", "notes", "agent"],
+      "triggers": ["comparar librerías", "comparar frameworks", "qué librería elegir", "alternativas"],
+      "mode": "compact_steps",
+      "version": "1.0.0",
+      "starter": false,
+      "download_url": "https://raw.githubusercontent.com/sayh09/leiter-skills/main/skills/comparar-librerias-tecnicas/SKILL.md"
+    },
+    {
+      "id": "destilar-notas-semana",
+      "name": "Resumen semanal de tus notas",
+      "description": "Consolida los últimos 7 días de apuntes en decisiones, bloqueos, top 3 prioridades y conexiones [[wikilinks]].",
+      "surfaces": ["notes", "agent"],
+      "triggers": ["resumen semanal", "destilar notas", "qué avancé esta semana", "revisión semanal"],
+      "mode": "compact_steps",
+      "version": "1.0.0",
+      "starter": false,
+      "download_url": "https://raw.githubusercontent.com/sayh09/leiter-skills/main/skills/destilar-notas-semana/SKILL.md"
+    },
+    {
+      "id": "preparar-junta-ejecutiva",
+      "name": "Preparar junta y minuta accionable",
+      "description": "Convierte ideas o notas sueltas en una agenda de 3 puntos o una minuta con acuerdos, responsables y fechas.",
+      "surfaces": ["notes", "agent"],
+      "triggers": ["preparar junta", "minuta de reunión", "agenda de junta", "resumen de reunión"],
+      "mode": "compact_steps",
+      "version": "1.0.0",
+      "starter": false,
+      "download_url": "https://raw.githubusercontent.com/sayh09/leiter-skills/main/skills/preparar-junta-ejecutiva/SKILL.md"
+    },
+    {
+      "id": "guion-short-alto-gancho",
+      "name": "Guion corto con gancho de 3 segundos",
+      "description": "Transforma una idea o nota en un guion vertical de 30–60 s con 2 variantes de gancho y sugerencias visuales por bloque.",
+      "surfaces": ["notes", "agent"],
+      "triggers": ["guion corto", "guion para short", "guion reel", "tiktok", "gancho viral"],
+      "mode": "compact_steps",
+      "version": "1.0.0",
+      "starter": false,
+      "download_url": "https://raw.githubusercontent.com/sayh09/leiter-skills/main/skills/guion-short-alto-gancho/SKILL.md"
+    },
+    {
+      "id": "diagnosticar-error-terminal",
+      "name": "Diagnosticar comando de terminal fallido",
+      "description": "Identifica la causa raíz de un error de terminal/stderr y sugiere el parche seguro mínimo sin comandos destructivos.",
+      "surfaces": ["terminal", "agent"],
+      "triggers": ["falló el comando", "error de terminal", "exit code", "zsh error", "stderr"],
+      "mode": "compact_steps",
+      "version": "1.0.0",
+      "starter": false,
+      "download_url": "https://raw.githubusercontent.com/sayh09/leiter-skills/main/skills/diagnosticar-error-terminal/SKILL.md"
     }
   ]
 }
