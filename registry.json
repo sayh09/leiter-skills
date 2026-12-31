@@ -1,0 +1,50 @@
+{
+  "version": "1.1.0",
+  "updatedAt": "2026-12-30",
+  "skills": [
+    {
+      "id": "comparador-opciones-tabla",
+      "name": "Comparar 3 opciones en tabla",
+      "description": "Extrae planes, precios y diferencias clave desde pestañas de Browse y los guarda en una tabla Markdown compacta en Notes.",
+      "surfaces": ["browse", "notes", "agent"],
+      "triggers": ["comparar", "3 opciones", "tabla comparativa", "comparar precios"],
+      "mode": "compact_steps",
+      "version": "1.0.0",
+      "starter": true,
+      "download_url": "https://raw.githubusercontent.com/sayh09/leiter-skills/main/skills/comparador-opciones-tabla/SKILL.md"
+    },
+    {
+      "id": "resumir-youtube-apuntes",
+      "name": "Resumir video de YouTube a apuntes",
+      "description": "Pegando solo el link de YouTube, extrae subtítulos localmente ($0 tokens) y genera apuntes estructurados con puntos clave y tareas.",
+      "surfaces": ["agent", "notes"],
+      "triggers": ["youtube", "youtu.be", "resumir video", "apuntes del video"],
+      "mode": "compact_steps",
+      "version": "1.0.0",
+      "starter": true,
+      "download_url": "https://raw.githubusercontent.com/sayh09/leiter-skills/main/skills/resumir-youtube-apuntes/SKILL.md"
+    },
+    {
+      "id": "explicar-corregir-error",
+      "name": "Explicar y corregir error de código",
+      "description": "Toma un error o stack trace del portapapeles, explica la causa raíz real y propone el parche mínimo verificable.",
+      "surfaces": ["agent"],
+      "triggers": ["typeerror", "exception", "traceback", "stack trace", "error de código", "corregir error"],
+      "mode": "compact_steps",
+      "version": "1.0.0",
+      "starter": true,
+      "download_url": "https://raw.githubusercontent.com/sayh09/leiter-skills/main/skills/explicar-corregir-error/SKILL.md"
+    },
+    {
+      "id": "extraer-datos-pdf",
+      "name": "Extraer datos clave de un PDF",
+      "description": "Lee texto localmente desde un PDF en Descargas ($0 tokens con lopdf), detecta fechas/montos/pendientes y lo envía a Notes.",
+      "surfaces": ["agent", "notes"],
+      "triggers": ["pdf", "factura", "extraer datos", "descargas", "documento"],
+      "mode": "compact_steps",
+      "version": "1.0.0",
+      "starter": true,
+      "download_url": "https://raw.githubusercontent.com/sayh09/leiter-skills/main/skills/extraer-datos-pdf/SKILL.md"
+    }
+  ]
+}
